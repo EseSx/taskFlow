@@ -8,3 +8,5 @@ export const i18n = createI18n({
   fallbackLocale: 'es',
   messages: { es, en },
 })
+
+document.documentElement.lang = i18n.global.locale.value
