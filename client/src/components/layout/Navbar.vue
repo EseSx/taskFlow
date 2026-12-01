@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
 import { PanelLeft, LogOut } from 'lucide-vue-next'
+import LanguageToggle from '@/components/ui/LanguageToggle.vue'
 
 defineProps<{ sidebarOpen: boolean }>()
 defineEmits(['toggle-sidebar'])
@@ -48,6 +49,9 @@ const handleLogout = async () => {
       Hola, {{ authStore.user?.name?.split(' ')[0] ?? 'Usuario' }}
     </span>
     <div class="w-px h-4 bg-white/10 hidden sm:block shrink-0" />
+
+    <!-- Boton de cambio de idioma -->
+    <LanguageToggle />
 
     <!-- Logout -->
     <button

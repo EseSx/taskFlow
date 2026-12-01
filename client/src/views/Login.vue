@@ -8,6 +8,7 @@ import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth'
 import { validateLoginForm } from '@/utils/validators'
+import LanguageToggle from '@/components/ui/LanguageToggle.vue'
 
 const router = useRouter()
 const authStore = useAuthStore()
@@ -64,6 +65,11 @@ const handleLogin = async () => {
       <div
         class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.15),transparent_75%)]"
       />
+    </div>
+
+    <!-- Boton de cambio de idioma -->
+    <div class="absolute top-4 right-4 z-20">
+      <LanguageToggle />
     </div>
 
     <div class="w-full max-w-sm z-10">
